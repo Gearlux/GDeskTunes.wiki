@@ -4,4 +4,18 @@ At it's current status, GDeskTunes is so usable that I use it as my default play
 
 Anyhow, I hope you find the application usable.
 
-* Howto use Logitech Media Keys in Windows ?
+### Resources
+
+This section lists resources, code, tutorials that were used to create GDeskTunes.
+I hope I did not forget anybody. If you think your work has contributed to GDeskTunes, please drop a message.
+
+* [Qt-roxeeplatiplus](http://qt-project.org/forums/viewthread/21165)
+* [Radiant Player](https://github.com/kbhomes/radiant-player-mac)
+
+* [Fancy Browser example](http://qt-project.org/doc/qt-5/qtwebkitexamples-webkitwidgets-fancybrowser-example.html)
+* [How to add a custom menu item to the windows system many](http://qt-project.org/forums/viewthread/21165)
+* [Adding New Protocols to QtWebKit](http://doc.qt.digia.com/qq/32/qq32-webkit-protocols.html)
+
+* [Oxygen Icons](https://github.com/pasnox/oxygen-icons-png)
+* [Yoo Icons](https://www.iconfinder.com/icons/60836/button_last.fm_lastfm_red_social_icon#size=48)
+* [Nabi Headphones](http://www.nabitablet.com/headphones)
