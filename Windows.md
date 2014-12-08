@@ -1,1 +1,6 @@
 > How to use media keys with a recent Logitech keyboard
+
+Add the following line to a file called "players.ini" in your SetPoint installation directory (default: "C:\Program Files\Logitech\SetPointP")
+
+`GDeskTunes=key,GDeskTunes.exe,Qt5QWindowIcon,xxx,xxx,0xb3,0xb3,0xb3,0xb1,0xb0,1,1,GDeskTunes`
+
